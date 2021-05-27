@@ -25,3 +25,5 @@ This project developed using:
    - mysql2 v2.2.5
    - pino v6.11.3
    - sequelize v6.6.2
+
+For more information about the API, please read the README.md 
