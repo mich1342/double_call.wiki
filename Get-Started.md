@@ -17,11 +17,11 @@ This project developed using:
 3. npm v6.14.13
 4. Visual Studio Code v1.56.2
 5. Dependencies:
-   > axios v0.21.1
-   > bcrypt v5.0.1
-   > dotenv v10.0.0
-   > express v8.5.1
-   > jsonwebtoken v8.5.1
-   > mysql2 v2.2.5
-   > pino v6.11.3
-   > sequelize v6.6.2
+   - axios v0.21.1
+   - bcrypt v5.0.1
+   - dotenv v10.0.0
+   - express v8.5.1
+   - jsonwebtoken v8.5.1
+   - mysql2 v2.2.5
+   - pino v6.11.3
+   - sequelize v6.6.2
